@@ -13,20 +13,21 @@ export default function Home() {
       {/* HERO */}
       <section className="hero">
         <div className="hero-content">
-          <p className="hero-eyebrow">Property · Structure · Growth</p>
-          <h1>Smarter decisions.<br /><em>Lasting returns.</em></h1>
+          <p className="hero-eyebrow">Relationships · Partnerships · Growth</p>
+          <h1>Wealth is built<br /><em>through the right people.</em></h1>
           <p className="hero-sub">
-            Imperis Capital is a boutique advisory firm helping individuals and businesses
-            make better investment decisions — across property, structure, and growth strategy.
+            Imperis Capital is a platform for growth — built on long-term relationships,
+            strategic partnerships, and projects that move with purpose.
+            If you're here, you're here for a reason.
           </p>
-          <a href="#contact" className="btn-primary">Start the conversation</a>
+          <a href="#contact" className="btn-primary">Let's connect</a>
         </div>
       </section>
 
       {/* SERVICES */}
       <section className="services" id="services">
-        <p className="section-label">What We Do</p>
-        <h2 className="section-title">Three lanes. One direction.</h2>
+        <p className="section-label">How We Move</p>
+        <h2 className="section-title">Three pillars. One direction.</h2>
         <div className="services-grid">
           {config.services.map((s) => (
             <div className="service-card" key={s.num}>
@@ -42,23 +43,23 @@ export default function Home() {
       <section className="approach" id="about">
         <div className="approach-body">
           <div className="approach-text">
-            <p className="section-label">Our Approach</p>
-            <h2 className="section-title">Institutional thinking.<br />Personal attention.</h2>
-            <p>We work with a small number of clients — by design. Every engagement gets our full attention, not a template. We take time to understand your position before we make a single recommendation.</p>
-            <p>Whether you're building a property portfolio, restructuring your assets, or scaling a business, the fundamentals are the same: clarity, patience, and the right moves at the right time.</p>
+            <p className="section-label">How We Think</p>
+            <h2 className="section-title">Long game thinking.<br /><em>Moved by the right people.</em></h2>
+            <p>We operate in a small circle — by design. The people we build with get our full attention, full access, and a genuine seat at the table. Not a pitch deck. Not a template.</p>
+            <p>Whether you're positioning wealth, building a portfolio, or launching something worth backing — the foundation is always the same: the right relationships, at the right time, moving in the right direction.</p>
           </div>
           <div className="approach-pillars">
             <div className="pillar">
-              <h4 className="pillar-title">Clarity First</h4>
-              <p className="pillar-desc">We strip away complexity and give you a clear picture of where you are, where you want to go, and what it takes to get there.</p>
+              <h4 className="pillar-title">The Right Room</h4>
+              <p className="pillar-desc">Access and relationships create leverage that capital alone can't buy. We put the right people in the same room — and let it compound from there.</p>
             </div>
             <div className="pillar">
-              <h4 className="pillar-title">Long-Term Thinking</h4>
-              <p className="pillar-desc">Short-term gains are easy to chase. We focus on decisions that compound over time — the ones that actually matter.</p>
+              <h4 className="pillar-title">Compounding Trust</h4>
+              <p className="pillar-desc">Relationships compound just like wealth. We invest in both over time — building the kind of trust that turns into real opportunity.</p>
             </div>
             <div className="pillar">
-              <h4 className="pillar-title">Aligned Interests</h4>
-              <p className="pillar-desc">We're in your corner. Our advice exists to serve your outcomes — not commissions, not volume, not a sales funnel.</p>
+              <h4 className="pillar-title">Shared Upside</h4>
+              <p className="pillar-desc">We move alongside the people we build with. Alignment isn't a talking point — it's how we operate.</p>
             </div>
           </div>
         </div>
@@ -66,9 +67,9 @@ export default function Home() {
 
       {/* CTA / CONTACT */}
       <section className="cta-section" id="contact">
-        <p className="section-label">Let's Talk</p>
-        <h2 className="section-title">Ready to move<br />with purpose?</h2>
-        <p className="cta-sub">A conversation costs nothing. Let's see if we're a fit.</p>
+        <p className="section-label">Get in the Room</p>
+        <h2 className="section-title">Ready to build<br /><em>something worth building?</em></h2>
+        <p className="cta-sub">If you've been pointed here, there's probably a reason. Let's have a conversation.</p>
         <div className="cta-buttons">
           <a href={`tel:${config.phone}`} className="btn-primary">Call {config.phoneDisplay}</a>
           <a href={`mailto:${config.email}`} className="btn-secondary">Send an Email</a>

@@ -19,18 +19,18 @@ export default {
   services: [
     {
       num: "01",
-      title: "Property Investment",
-      desc: "Strategic guidance on residential and commercial property — from acquisition and due diligence to portfolio positioning. Cut through the noise and invest with conviction.",
+      title: "Relationships & Access",
+      desc: "The right room changes everything. We connect people to people, and people to opportunity — building the kind of network that opens doors capital alone never could.",
     },
     {
       num: "02",
-      title: "Investment Structuring",
-      desc: "The right structure changes everything. We help you hold, protect, and grow assets through entity design, tax positioning, and long-term planning that actually fits your life.",
+      title: "Capital & Structure",
+      desc: "Wealth built on the right foundations. Property, entities, and long-term positioning — structured to hold, grow, and compound over time.",
     },
     {
       num: "03",
-      title: "Business Growth",
-      desc: "For founders and operators ready to scale. From SEO and digital presence to positioning and growth strategy — we help businesses grow with intent, not accident.",
+      title: "Projects & Movement",
+      desc: "Real ideas need real momentum. We move alongside founders and operators — turning strong relationships and vision into projects that actually get built.",
     },
   ],
 }
