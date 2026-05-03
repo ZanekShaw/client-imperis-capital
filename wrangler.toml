@@ -1,0 +1,11 @@
+name = "contact-form-imperis-capital"
+main = "workers/contact-form.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+NOTIFY_EMAIL = "hello@imperiscapital.com"
+
+# Email binding — configure in Cloudflare dashboard
+# Dashboard → Workers → contact-form-imperis-capital → Settings → Bindings → Add Email Binding
+# Binding name: EMAIL
+# Destination: hello@imperiscapital.com
