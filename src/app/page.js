@@ -38,27 +38,28 @@ export default function Home() {
         </div>
       </section>
 
-      {/* APPROACH */}
+      {/* ABOUT */}
       <section className="approach" id="about">
         <div className="approach-body">
           <div className="approach-text">
-            <p className="section-label">Our Approach</p>
-            <h2 className="section-title">Institutional thinking.<br />Personal attention.</h2>
-            <p>We work with a small number of clients — by design. Every engagement gets our full attention, not a template. We take time to understand your position before we make a single recommendation.</p>
-            <p>Whether you're building a property portfolio, restructuring your assets, or scaling a business, the fundamentals are the same: clarity, patience, and the right moves at the right time.</p>
+            <p className="section-label">About {config.founderName}</p>
+            <h2 className="section-title">Grounded thinking.<br /><em>Real results.</em></h2>
+            <p>Imperis Capital was created to connect people with practical opportunities — across property, business growth, and strategic positioning. Not theory, not noise. Just clear thinking and the right moves at the right time.</p>
+            <p>{config.founderName} brings a client-focused background across relationship management, operations, and recruitment, with years spent working directly alongside business owners and stakeholders. His approach is straightforward: understand your position, cut through the complexity, and help you make confident decisions.</p>
+            <p>The focus is on property, capital growth, and business strategy — built on long-term relationships, not transactions.</p>
           </div>
           <div className="approach-pillars">
             <div className="pillar">
               <h4 className="pillar-title">Clarity First</h4>
-              <p className="pillar-desc">We strip away complexity and give you a clear picture of where you are, where you want to go, and what it takes to get there.</p>
+              <p className="pillar-desc">Complex situations get clear answers. The goal is always to give you a precise picture of where you stand and what to do next — without overcomplicating the process.</p>
             </div>
             <div className="pillar">
-              <h4 className="pillar-title">Long-Term Thinking</h4>
-              <p className="pillar-desc">Short-term gains are easy to chase. We focus on decisions that compound over time — the ones that actually matter.</p>
+              <h4 className="pillar-title">Long-Term Relationships</h4>
+              <p className="pillar-desc">This isn't transactional. The focus is on building trust over time — the kind of relationship where you can pick up the phone and get a straight answer.</p>
             </div>
             <div className="pillar">
-              <h4 className="pillar-title">Aligned Interests</h4>
-              <p className="pillar-desc">We're in your corner. Our advice exists to serve your outcomes — not commissions, not volume, not a sales funnel.</p>
+              <h4 className="pillar-title">Where Value Is Created</h4>
+              <p className="pillar-desc">Whether it's property, capital growth, or business strategy — the work is identifying where real value can be created and helping you move toward it with conviction.</p>
             </div>
           </div>
         </div>
@@ -68,10 +69,10 @@ export default function Home() {
       <section className="cta-section" id="contact">
         <p className="section-label">Let's Talk</p>
         <h2 className="section-title">Ready to move<br />with purpose?</h2>
-        <p className="cta-sub">A conversation costs nothing. Let's see if we're a fit.</p>
+        <p className="cta-sub">Call or email me directly. A conversation costs nothing.</p>
         <div className="cta-buttons">
           <a href={`tel:${config.phone}`} className="btn-primary">Call {config.phoneDisplay}</a>
-          <a href={`mailto:${config.email}`} className="btn-secondary">Send an Email</a>
+          <a href={`mailto:${config.email}`} className="btn-secondary">Email {config.emailDisplay}</a>
         </div>
         <br /><br />
         <ContactForm />

@@ -1,9 +1,11 @@
 export default {
   businessName: "Imperis Capital",
   slug:         "imperis-capital",
-  phone:        "0409015210",
-  phoneDisplay: "0409 015 210",
-  email:        "hello@imperiscapital.com",
+  founderName:  "Christian Rodrigo",
+  phone:        "0410866374",
+  phoneDisplay: "0410 866 374",
+  email:        "christian@imperiscapital.com", // PLACEHOLDER — email not yet active
+  emailDisplay: "christian@imperiscapital.com",
   suburb:       "",
   domain:       "imperiscapital.com",
   colors: {
